@@ -1,0 +1,7 @@
+{
+  "name": "NexusAI: Autonomous BI ",
+  "description": "A website for an AI-powered autonomous business intelligence (BI) & Conversational Analytics Platform, designed with a minimal, Vercel-inspired aesthetic featuring intentional motion and subtle experimental effects.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
